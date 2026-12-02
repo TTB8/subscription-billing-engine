@@ -7,6 +7,9 @@ integration: real Stripe API calls, real webhook signatures, real decline codes.
 Everything here uses Stripe **test mode**. The API refuses to boot with a live
 key (`sk_live_...`), so you cannot charge real money by accident.
 
+> **Status:** this guide has not yet been run end to end against a real Stripe
+> account. If a step does not behave as described, please open an issue.
+
 ## What you need
 
 - A Stripe account (test mode is on by default for a new account)

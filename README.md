@@ -246,6 +246,10 @@ The tests use a fake provider. To check the real integration with the Stripe CLI
 a renewal, a failing renewal, the retry schedule, recovery, a refund and a cancel, with
 a helper script (`scripts/demo.sh`) to move time along without waiting 28 days.
 
+**Status:** this walkthrough has not yet been run end to end against a real Stripe
+account. The integration is covered by the automated tests through the fake provider
+and by the gateway's unit tests; the real-Stripe run is the one check still to do.
+
 | Purpose                               | Value                                                        |
 | ------------------------------------- | ------------------------------------------------------------ |
 | Successful card                       | `4242 4242 4242 4242`, any future date, any CVC              |
