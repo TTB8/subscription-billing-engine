@@ -4,6 +4,13 @@ All notable changes are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Security
+
+- pnpm refuses package versions published less than a day ago (`minimumReleaseAge: 1440` in
+  `pnpm-workspace.yaml`), so a hijacked release cannot reach an install before it is pulled.
+
 ## [0.1.0] - 2026-11-06
 
 First public version.
